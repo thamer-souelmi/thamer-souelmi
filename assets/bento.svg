@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="488" viewBox="0 0 880 488" role="img" aria-labelledby="bentoTitle bentoDesc">
   <title id="bentoTitle">About Thamer Souelmi — currently, focus, education, languages</title>
-  <desc id="bentoDesc">Currently: Full-Stack, Generative AI and DevOps Engineer at Allence Tunisie since September 2025, Tunis, Tunisia. Focus: DevOps and Infrastructure (Terraform, Docker, GitLab CI/CD); Full-Stack Engineering (Python, Angular, REST and WebSocket APIs); Generative AI (MCP, AI assistants, OpenCV). Education: Engineering Degree in Computer Science, ESPRIT Tunis (2022–2025); Applied Licence in Electrical Engineering, ISET Sousse (2018–2022). Languages: Arabic (Native), French (Fluent), English (Professional). Based in Ariana, Tunis, UTC+1 — remote-friendly.</desc>
+  <desc id="bentoDesc">Currently: Full-Stack, Generative AI and DevOps Engineer at Allence Tunisie since July 2026, Tunis, Tunisia. Focus: DevOps and Infrastructure (Terraform, Docker, GitLab CI/CD); Full-Stack Engineering (Python, Angular, REST and WebSocket APIs); Generative AI (MCP, AI assistants, OpenCV). Education: Engineering Degree in Computer Science, ESPRIT Tunis (2022–2025); Applied Licence in Electrical Engineering, ISET Sousse (2018–2022). Languages: Arabic, French, English. Based in Ariana, Tunis, UTC+1 — remote-friendly.</desc>
   <style>
     .eyebrow { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 1.6px; fill: #8E8E93; }
     .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 1.2px; fill: #8E8E93; }
@@ -11,7 +11,6 @@
     .school { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 15.5px; font-weight: 600; letter-spacing: -0.1px; fill: #F5F5F7; }
     .place { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #A1A1AA; }
     .lang { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 15.5px; font-weight: 600; letter-spacing: -0.1px; fill: #F5F5F7; }
-    .level { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #A1A1AA; }
     .remote { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 1.2px; fill: #30D158; }
 </style>
   <g transform="translate(0 0)">
@@ -45,7 +44,7 @@
     <text x="28" y="112" class="title">Allence Tunisie</text>
     <text x="28" y="141" class="sub">Full-Stack · Generative AI · DevOps</text>
     <line x1="28" y1="174" x2="404" y2="174" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <text x="28" y="203" class="mono">SINCE SEPT. 2025</text>
+    <text x="28" y="203" class="mono">SINCE JULY 2026</text>
     <text x="404" y="203" text-anchor="end" class="mono">TUNIS, TUNISIA</text>
   </g>
   <g transform="translate(448 0)">
@@ -128,13 +127,10 @@
     <text x="28" y="41" class="eyebrow">LANGUAGES &amp; BASE</text>
     <circle cx="32" cy="93" r="3.5" fill="#64D2FF"/>
     <text x="45" y="98" class="lang">Arabic</text>
-    <text x="404" y="98" text-anchor="end" class="level">Native</text>
     <circle cx="32" cy="127" r="3.5" fill="#BF5AF2"/>
     <text x="45" y="132" class="lang">French</text>
-    <text x="404" y="132" text-anchor="end" class="level">Fluent</text>
     <circle cx="32" cy="161" r="3.5" fill="#FF9F0A"/>
     <text x="45" y="166" class="lang">English</text>
-    <text x="404" y="166" text-anchor="end" class="level">Professional</text>
     <line x1="28" y1="190" x2="404" y2="190" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <text x="28" y="215" class="mono">ARIANA, TUNIS · UTC+1</text>
     <text x="404" y="215" text-anchor="end" class="remote">REMOTE-FRIENDLY</text>

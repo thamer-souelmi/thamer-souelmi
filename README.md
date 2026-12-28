@@ -17,7 +17,7 @@
 I build end-to-end products — **Python &amp; Angular** features, **MCP-powered generative AI**, and the **Terraform + GitLab CI/CD** pipelines that ship them. Currently a Full-Stack, Generative AI &amp; DevOps Engineer at **Allence Tunisie**, and open to remote or international opportunities.
 
 <p align="center">
-  <img src="assets/bento.svg" width="100%" alt="About Thamer Souelmi: currently at Allence Tunisie since Sept. 2025 (Tunis, Tunisia); focus on DevOps & Infrastructure, Full-Stack Engineering and Generative AI; education: ESPRIT (2022–2025) and ISET Sousse (2018–2022); languages: Arabic, French, English; based in Ariana, Tunis, remote-friendly." />
+  <img src="assets/bento.svg" width="100%" alt="About Thamer Souelmi: currently at Allence Tunisie since July 2026 (Tunis, Tunisia); focus on DevOps & Infrastructure, Full-Stack Engineering and Generative AI; education: ESPRIT (2022–2025) and ISET Sousse (2018–2022); languages: Arabic, French, English; based in Ariana, Tunis, remote-friendly." />
 </p>
 
 <h2 align="center"><img src="assets/icons/stack.svg" height="26" align="absmiddle" alt="" />&nbsp;Tech Stack</h2>
@@ -38,7 +38,7 @@ I build end-to-end products — **Python &amp; Angular** features, **MCP-powered
 
 <h2 align="center"><img src="assets/icons/experience.svg" height="26" align="absmiddle" alt="" />&nbsp;Experience</h2>
 
-**Full-Stack, Generative AI & DevOps Engineer** · Allence Tunisie · *Sept. 2025 – Present*
+**Full-Stack, Generative AI & DevOps Engineer** · Allence Tunisie · *Jul. 2026 – Present*
 
 - **DevOps & infrastructure migration:** migrating the infrastructure and its Terraform state, adapting tooling and GitLab CI/CD pipelines to the migrated environments, and fixing version reports and archive dependency/metadata packaging.
 - **Career (AI-assisted recruitment platform):** CV analysis, job matching, AI-assisted interviews, candidate search and quizzes — full-stack contributions with a Python back-end and Angular front-end.

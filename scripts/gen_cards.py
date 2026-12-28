@@ -26,7 +26,6 @@ BENTO_CSS = f"""
     .school {{ font-family: {FONT}; font-size: 15.5px; font-weight: 600; letter-spacing: -0.1px; fill: {WHITE}; }}
     .place {{ font-family: {FONT}; font-size: 12.5px; font-weight: 500; fill: {SILVER}; }}
     .lang {{ font-family: {FONT}; font-size: 15.5px; font-weight: 600; letter-spacing: -0.1px; fill: {WHITE}; }}
-    .level {{ font-family: {FONT}; font-size: 13px; font-weight: 500; fill: {SILVER}; }}
     .remote {{ font-family: {MONO}; font-size: 10.5px; font-weight: 600; letter-spacing: 1.2px; fill: {GREEN}; }}
 """
 
@@ -71,7 +70,7 @@ def card_currently() -> str:
     <text x="28" y="112" class="title">Allence Tunisie</text>
     <text x="28" y="141" class="sub">Full-Stack · Generative AI · DevOps</text>
     <line x1="28" y1="174" x2="{RIGHT}" y2="174" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <text x="28" y="203" class="mono">SINCE SEPT. 2025</text>
+    <text x="28" y="203" class="mono">SINCE JULY 2026</text>
     <text x="{RIGHT}" y="203" text-anchor="end" class="mono">TUNIS, TUNISIA</text>"""
 
 
@@ -111,17 +110,16 @@ def card_education() -> str:
 def card_languages() -> str:
     chip = chip_markup("globe-duotone", TEAL, BLUE, 360, 24, size=44, radius=12, glyph=30, prefix="lan-chip")
     rows = [
-        (TEAL, "Arabic", "Native"),
-        (PURPLE, "French", "Fluent"),
-        (ORANGE, "English", "Professional"),
+        (TEAL, "Arabic"),
+        (PURPLE, "French"),
+        (ORANGE, "English"),
     ]
     rows_svg = []
-    for i, (accent, lang, level) in enumerate(rows):
+    for i, (accent, lang) in enumerate(rows):
         y = 98 + i * 34
         rows_svg.append(
             f'    <circle cx="32" cy="{y - 5}" r="3.5" fill="{accent}"/>\n'
-            f'    <text x="45" y="{y}" class="lang">{escape(lang)}</text>\n'
-            f'    <text x="{RIGHT}" y="{y}" text-anchor="end" class="level">{escape(level)}</text>'
+            f'    <text x="45" y="{y}" class="lang">{escape(lang)}</text>'
         )
     return f"""    {chip}
     <text x="28" y="41" class="eyebrow">LANGUAGES &amp; BASE</text>
@@ -144,11 +142,11 @@ def build_bento() -> str:
         _bento_card("lan", x2, y2, TEAL, card_languages()),
     ])
     desc = (
-        "Currently: Full-Stack, Generative AI and DevOps Engineer at Allence Tunisie since September 2025, Tunis, Tunisia. "
+        "Currently: Full-Stack, Generative AI and DevOps Engineer at Allence Tunisie since July 2026, Tunis, Tunisia. "
         "Focus: DevOps and Infrastructure (Terraform, Docker, GitLab CI/CD); Full-Stack Engineering (Python, Angular, REST and WebSocket APIs); "
         "Generative AI (MCP, AI assistants, OpenCV). "
         "Education: Engineering Degree in Computer Science, ESPRIT Tunis (2022–2025); Applied Licence in Electrical Engineering, ISET Sousse (2018–2022). "
-        "Languages: Arabic (Native), French (Fluent), English (Professional). Based in Ariana, Tunis, UTC+1 — remote-friendly."
+        "Languages: Arabic, French, English. Based in Ariana, Tunis, UTC+1 — remote-friendly."
     )
     return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="bentoTitle bentoDesc">
