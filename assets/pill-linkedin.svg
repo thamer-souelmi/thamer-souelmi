@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="36" viewBox="0 0 117 36" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17171E"/>
+      <stop offset="1" stop-color="#0C0C11"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.1px; fill: #F5F5F7; }
+  </style>
+  <rect x="0.75" y="0.75" width="115.5" height="34.5" rx="17.25" fill="url(#pillBg)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="20" cy="18" r="7" fill="#0A84FF" fill-opacity="0.22"/>
+  <circle cx="20" cy="18" r="4" fill="#0A84FF"/>
+  <text x="34" y="23.2" class="pill-text">LinkedIn</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="DevOps &amp; Infrastructure">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111117"/>
+      <stop offset="1" stop-color="#0A0A0E"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.1px; fill: #F5F5F7; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #E8E8ED; }
+  </style>
+  <rect x="0.75" y="0.75" width="878.5" height="166.5" rx="24" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  <rect x="26" y="26" width="5" height="17" rx="2.5" fill="#64D2FF"/>
+  <text x="43" y="40" class="title">DevOps &amp; Infrastructure</text>
+  <g>
+    <rect x="26" y="58" width="116" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="77" r="4" fill="#A067DA"/>
+    <text x="58" y="82.2" class="pill-text">Terraform</text>
+  </g>
+  <g>
+    <rect x="152" y="58" width="96" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="171" cy="77" r="4" fill="#2496ED"/>
+    <text x="184" y="82.2" class="pill-text">Docker</text>
+  </g>
+  <g>
+    <rect x="258" y="58" width="166" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="277" cy="77" r="4" fill="#2496ED"/>
+    <text x="290" y="82.2" class="pill-text">Docker Compose</text>
+  </g>
+  <g>
+    <rect x="434" y="58" width="143" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="453" cy="77" r="4" fill="#FC6D26"/>
+    <text x="466" y="82.2" class="pill-text">GitLab CI/CD</text>
+  </g>
+  <g>
+    <rect x="587" y="58" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="606" cy="77" r="4" fill="#E85D4A"/>
+    <text x="619" y="82.2" class="pill-text">Jenkins</text>
+  </g>
+  <g>
+    <rect x="701" y="58" width="68" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="720" cy="77" r="4" fill="#F05032"/>
+    <text x="733" y="82.2" class="pill-text">Git</text>
+  </g>
+  <g>
+    <rect x="26" y="106" width="91" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="125" r="4" fill="#8E8E93"/>
+    <text x="58" y="130.2" class="pill-text">Nexus</text>
+  </g>
+  <g>
+    <rect x="127" y="106" width="88" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="146" cy="125" r="4" fill="#FCC624"/>
+    <text x="159" y="130.2" class="pill-text">Linux</text>
+  </g>
+</svg>

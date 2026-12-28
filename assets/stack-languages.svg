@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-label="Languages">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111117"/>
+      <stop offset="1" stop-color="#0A0A0E"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.1px; fill: #F5F5F7; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #E8E8ED; }
+  </style>
+  <rect x="0.75" y="0.75" width="878.5" height="118.5" rx="24" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  <rect x="26" y="26" width="5" height="17" rx="2.5" fill="#0A84FF"/>
+  <text x="43" y="40" class="title">Languages</text>
+  <g>
+    <rect x="26" y="58" width="96" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="77" r="4" fill="#4B8BBE"/>
+    <text x="58" y="82.2" class="pill-text">Python</text>
+  </g>
+  <g>
+    <rect x="132" y="58" width="82" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="151" cy="77" r="4" fill="#F89820"/>
+    <text x="164" y="82.2" class="pill-text">Java</text>
+  </g>
+  <g>
+    <rect x="224" y="58" width="90" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="243" cy="77" r="4" fill="#7F52FF"/>
+    <text x="256" y="82.2" class="pill-text">Kotlin</text>
+  </g>
+  <g>
+    <rect x="324" y="58" width="125" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="343" cy="77" r="4" fill="#F7DF1E"/>
+    <text x="356" y="82.2" class="pill-text">JavaScript</text>
+  </g>
+  <g>
+    <rect x="459" y="58" width="125" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="478" cy="77" r="4" fill="#3178C6"/>
+    <text x="491" y="82.2" class="pill-text">TypeScript</text>
+  </g>
+  <g>
+    <rect x="594" y="58" width="77" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="613" cy="77" r="4" fill="#8892BF"/>
+    <text x="626" y="82.2" class="pill-text">PHP</text>
+  </g>
+  <g>
+    <rect x="681" y="58" width="57" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="700" cy="77" r="4" fill="#A8B9CC"/>
+    <text x="713" y="82.2" class="pill-text">C</text>
+  </g>
+  <g>
+    <rect x="748" y="58" width="77" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="767" cy="77" r="4" fill="#8E8E93"/>
+    <text x="780" y="82.2" class="pill-text">SQL</text>
+  </g>
+</svg>

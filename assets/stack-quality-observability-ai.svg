@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-label="Quality, Observability &amp; AI">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111117"/>
+      <stop offset="1" stop-color="#0A0A0E"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.1px; fill: #F5F5F7; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #E8E8ED; }
+  </style>
+  <rect x="0.75" y="0.75" width="878.5" height="118.5" rx="24" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  <rect x="26" y="26" width="5" height="17" rx="2.5" fill="#FF375F"/>
+  <text x="43" y="40" class="title">Quality, Observability &amp; AI</text>
+  <g>
+    <rect x="26" y="58" width="86" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="77" r="4" fill="#30D158"/>
+    <text x="58" y="82.2" class="pill-text">JUnit</text>
+  </g>
+  <g>
+    <rect x="122" y="58" width="123" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="141" cy="77" r="4" fill="#4E9BCD"/>
+    <text x="154" y="82.2" class="pill-text">SonarQube</text>
+  </g>
+  <g>
+    <rect x="255" y="58" width="131" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="274" cy="77" r="4" fill="#E6522C"/>
+    <text x="287" y="82.2" class="pill-text">Prometheus</text>
+  </g>
+  <g>
+    <rect x="396" y="58" width="101" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="415" cy="77" r="4" fill="#F46800"/>
+    <text x="428" y="82.2" class="pill-text">Grafana</text>
+  </g>
+  <g>
+    <rect x="507" y="58" width="103" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="526" cy="77" r="4" fill="#5C3EE8"/>
+    <text x="539" y="82.2" class="pill-text">OpenCV</text>
+  </g>
+  <g>
+    <rect x="620" y="58" width="143" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="639" cy="77" r="4" fill="#BF5AF2"/>
+    <text x="652" y="82.2" class="pill-text">Generative AI</text>
+  </g>
+  <g>
+    <rect x="773" y="58" width="80" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="792" cy="77" r="4" fill="#F5F5F7"/>
+    <text x="805" y="82.2" class="pill-text">MCP</text>
+  </g>
+</svg>

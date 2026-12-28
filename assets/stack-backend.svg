@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-label="Backend">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111117"/>
+      <stop offset="1" stop-color="#0A0A0E"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.1px; fill: #F5F5F7; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #E8E8ED; }
+  </style>
+  <rect x="0.75" y="0.75" width="878.5" height="118.5" rx="24" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  <rect x="26" y="26" width="5" height="17" rx="2.5" fill="#BF5AF2"/>
+  <text x="43" y="40" class="title">Backend</text>
+  <g>
+    <rect x="26" y="58" width="129" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="77" r="4" fill="#6DB33F"/>
+    <text x="58" y="82.2" class="pill-text">Spring Boot</text>
+  </g>
+  <g>
+    <rect x="165" y="58" width="109" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="184" cy="77" r="4" fill="#E8E8ED"/>
+    <text x="197" y="82.2" class="pill-text">Symfony</text>
+  </g>
+  <g>
+    <rect x="284" y="58" width="117" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="303" cy="77" r="4" fill="#30D158"/>
+    <text x="316" y="82.2" class="pill-text">REST API</text>
+  </g>
+  <g>
+    <rect x="411" y="58" width="126" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="430" cy="77" r="4" fill="#64D2FF"/>
+    <text x="443" y="82.2" class="pill-text">WebSocket</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="Frontend &amp; Mobile">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111117"/>
+      <stop offset="1" stop-color="#0A0A0E"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.1px; fill: #F5F5F7; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #E8E8ED; }
+  </style>
+  <rect x="0.75" y="0.75" width="878.5" height="166.5" rx="24" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  <rect x="26" y="26" width="5" height="17" rx="2.5" fill="#FF9F0A"/>
+  <text x="43" y="40" class="title">Frontend &amp; Mobile</text>
+  <g>
+    <rect x="26" y="58" width="101" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="77" r="4" fill="#DD0031"/>
+    <text x="58" y="82.2" class="pill-text">Angular</text>
+  </g>
+  <g>
+    <rect x="137" y="58" width="99" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="156" cy="77" r="4" fill="#E34F26"/>
+    <text x="169" y="82.2" class="pill-text">HTML5</text>
+  </g>
+  <g>
+    <rect x="246" y="58" width="86" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="265" cy="77" r="4" fill="#4DA3FF"/>
+    <text x="278" y="82.2" class="pill-text">CSS3</text>
+  </g>
+  <g>
+    <rect x="342" y="58" width="190" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="361" cy="77" r="4" fill="#7F52FF"/>
+    <text x="374" y="82.2" class="pill-text">Kotlin Multiplatform</text>
+  </g>
+  <g>
+    <rect x="542" y="58" width="174" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="561" cy="77" r="4" fill="#4285F4"/>
+    <text x="574" y="82.2" class="pill-text">Jetpack Compose</text>
+  </g>
+  <g>
+    <rect x="26" y="106" width="213" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="45" cy="125" r="4" fill="#5E5CE6"/>
+    <text x="58" y="130.2" class="pill-text">Compose Multiplatform</text>
+  </g>
+  <g>
+    <rect x="249" y="106" width="95" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="268" cy="125" r="4" fill="#54C5F8"/>
+    <text x="281" y="130.2" class="pill-text">Flutter</text>
+  </g>
+  <g>
+    <rect x="354" y="106" width="101" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="373" cy="125" r="4" fill="#3DDC84"/>
+    <text x="386" y="130.2" class="pill-text">Android</text>
+  </g>
+  <g>
+    <rect x="465" y="106" width="110" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="484" cy="125" r="4" fill="#FFCA28"/>
+    <text x="497" y="130.2" class="pill-text">Firebase</text>
+  </g>
+</svg>
