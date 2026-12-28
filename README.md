@@ -3,19 +3,22 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/souelmi-thamer-22762a1ba"><img src="assets/pill-linkedin.svg" height="34" alt="LinkedIn" /></a>
-  <a href="mailto:thamersouelmi10@gmail.com"><img src="assets/pill-email.svg" height="34" alt="Email" /></a>
-  <img src="assets/pill-location.svg" height="34" alt="Ariana, Tunis · Tunisia" />
+  <a href="https://www.linkedin.com/in/souelmi-thamer-22762a1ba"><img src="assets/pill-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="mailto:thamersouelmi10@gmail.com"><img src="assets/pill-email.svg" height="36" alt="Email" /></a>
+  <img src="assets/pill-location.svg" height="36" alt="Ariana, Tunis · Tunisia" />
+</p>
+
+<p align="center">
+  <img src="assets/ticker.svg" width="100%" alt="Tech stack: Python, Angular, Terraform, Docker, GitLab CI/CD, Spring Boot, Kotlin, Flutter, Generative AI, MCP, Symfony, Prometheus, Grafana, Linux, Firebase, TypeScript" />
 </p>
 
 <h2 align="center"><img src="assets/icons/about.svg" height="26" align="absmiddle" alt="" />&nbsp;About Me</h2>
 
-I'm a **Full-Stack & DevOps Engineer** from Tunisia with experience in web, back-end and mobile development, currently working at **Allence Tunisie**.
+I build end-to-end products — **Python &amp; Angular** features, **MCP-powered generative AI**, and the **Terraform + GitLab CI/CD** pipelines that ship them. Currently a Full-Stack, Generative AI &amp; DevOps Engineer at **Allence Tunisie**, and open to remote or international opportunities.
 
-- **Currently** — Full-Stack, Generative AI & DevOps Engineer at Allence Tunisie (since Sept. 2025): my work has evolved from Python/Angular full-stack development to MCP-powered generative AI, then to Terraform infrastructure migration and GitLab CI/CD.
-- **Focus** — end-to-end delivery: REST APIs, real-time apps with WebSocket, cross-platform mobile (Kotlin Multiplatform, Flutter) and CI/CD.
-- **Learning** — React.
-- **Location** — Ariana, Tunis · open to remote and international opportunities.
+<p align="center">
+  <img src="assets/bento.svg" width="100%" alt="About Thamer Souelmi: currently at Allence Tunisie since Sept. 2025 (Tunis, Tunisia); focus on DevOps & Infrastructure, Full-Stack Engineering and Generative AI; education: ESPRIT (2022–2025) and ISET Sousse (2018–2022); languages: Arabic, French, English; based in Ariana, Tunis, remote-friendly." />
+</p>
 
 <h2 align="center"><img src="assets/icons/stack.svg" height="26" align="absmiddle" alt="" />&nbsp;Tech Stack</h2>
 
@@ -28,6 +31,10 @@ I'm a **Full-Stack & DevOps Engineer** from Tunisia with experience in web, back
 <p align="center"><img src="assets/stack-devops-infrastructure.svg" width="100%" alt="DevOps &amp; Infrastructure: Terraform, Docker, Docker Compose, GitLab CI/CD, Jenkins, Git, Nexus, Linux" /></p>
 
 <p align="center"><img src="assets/stack-quality-observability-ai.svg" width="100%" alt="Quality, Observability &amp; AI: JUnit, SonarQube, Prometheus, Grafana, OpenCV, Generative AI, MCP" /></p>
+
+<h2 align="center"><img src="assets/icons/ship.svg" height="26" align="absmiddle" alt="" />&nbsp;How I Ship</h2>
+
+<p align="center"><img src="assets/pipeline.svg" width="100%" alt="Delivery pipeline: Code and Git reviews → GitLab CI/CD pipelines → tests and quality with JUnit and SonarQube → artifact registry with Nexus → infrastructure and containers with Terraform and Docker → monitoring with Prometheus and Grafana. AI layer: MCP-powered assistants, CV analysis and AI interviews inside the products I ship (Career, Moveo)." /></p>
 
 <h2 align="center"><img src="assets/icons/experience.svg" height="26" align="absmiddle" alt="" />&nbsp;Experience</h2>
 

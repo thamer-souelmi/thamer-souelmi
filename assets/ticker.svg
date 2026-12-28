@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="46" viewBox="0 0 880 46" role="img" aria-label="Tech stack: Python, Angular, Terraform, Docker, GitLab CI/CD, Spring Boot, Kotlin, Flutter, Generative AI, MCP, Symfony, Prometheus, Grafana, Linux, Firebase, TypeScript">
+  <defs>
+    <linearGradient id="tickBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121219"/>
+      <stop offset="1" stop-color="#0A0A0F"/>
+    </linearGradient>
+    <linearGradient id="fadeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.09" stop-color="#FFFFFF"/>
+      <stop offset="0.91" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edgeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="46">
+      <rect width="880" height="46" fill="url(#fadeGrad)"/>
+    </mask>
+    <clipPath id="pillClip"><rect x="0.75" y="0.75" width="878.5" height="44.5" rx="22.25"/></clipPath>
+  </defs>
+  <style>
+    .tick { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 12.5px; font-weight: 600; letter-spacing: 1.2px; fill: #C7C7CC; }
+  </style>
+  <rect x="0.75" y="0.75" width="878.5" height="44.5" rx="22.25" fill="url(#tickBg)" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.5"/>
+  <g clip-path="url(#pillClip)">
+    <g mask="url(#edgeMask)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1903.7 0" dur="39.7s" repeatCount="indefinite"/>
+        <circle cx="3.5" cy="23" r="3" fill="#4B8BBE"/>
+        <text x="14.0" y="27.3" class="tick">PYTHON</text>
+        <circle cx="106.0" cy="23" r="3" fill="#DD0031"/>
+        <text x="116.5" y="27.3" class="tick">ANGULAR</text>
+        <circle cx="218.4" cy="23" r="3" fill="#A067DA"/>
+        <text x="228.9" y="27.3" class="tick">TERRAFORM</text>
+        <circle cx="353.3" cy="23" r="3" fill="#2496ED"/>
+        <text x="363.8" y="27.3" class="tick">DOCKER</text>
+        <circle cx="455.8" cy="23" r="3" fill="#FC6D26"/>
+        <text x="466.3" y="27.3" class="tick">GITLAB CI/CD</text>
+        <circle cx="603.0" cy="23" r="3" fill="#6DB33F"/>
+        <text x="613.5" y="27.3" class="tick">SPRING BOOT</text>
+        <circle cx="746.0" cy="23" r="3" fill="#7F52FF"/>
+        <text x="756.5" y="27.3" class="tick">KOTLIN</text>
+        <circle cx="844.2" cy="23" r="3" fill="#54C5F8"/>
+        <text x="854.8" y="27.3" class="tick">FLUTTER</text>
+        <circle cx="956.7" cy="23" r="3" fill="#BF5AF2"/>
+        <text x="967.2" y="27.3" class="tick">GENERATIVE AI</text>
+        <circle cx="1115.4" cy="23" r="3" fill="#F5F5F7"/>
+        <text x="1125.9" y="27.3" class="tick">MCP</text>
+        <circle cx="1190.5" cy="23" r="3" fill="#E8E8ED"/>
+        <text x="1201.0" y="27.3" class="tick">SYMFONY</text>
+        <circle cx="1305.5" cy="23" r="3" fill="#E6522C"/>
+        <text x="1316.0" y="27.3" class="tick">PROMETHEUS</text>
+        <circle cx="1450.3" cy="23" r="3" fill="#F46800"/>
+        <text x="1460.8" y="27.3" class="tick">GRAFANA</text>
+        <circle cx="1562.7" cy="23" r="3" fill="#FCC624"/>
+        <text x="1573.2" y="27.3" class="tick">LINUX</text>
+        <circle cx="1651.0" cy="23" r="3" fill="#FFCA28"/>
+        <text x="1661.5" y="27.3" class="tick">FIREBASE</text>
+        <circle cx="1769.2" cy="23" r="3" fill="#3178C6"/>
+        <text x="1779.7" y="27.3" class="tick">TYPESCRIPT</text>
+        <circle cx="1907.2" cy="23" r="3" fill="#4B8BBE"/>
+        <text x="1917.7" y="27.3" class="tick">PYTHON</text>
+        <circle cx="2009.7" cy="23" r="3" fill="#DD0031"/>
+        <text x="2020.2" y="27.3" class="tick">ANGULAR</text>
+        <circle cx="2122.2" cy="23" r="3" fill="#A067DA"/>
+        <text x="2132.7" y="27.3" class="tick">TERRAFORM</text>
+        <circle cx="2257.0" cy="23" r="3" fill="#2496ED"/>
+        <text x="2267.5" y="27.3" class="tick">DOCKER</text>
+        <circle cx="2359.5" cy="23" r="3" fill="#FC6D26"/>
+        <text x="2370.0" y="27.3" class="tick">GITLAB CI/CD</text>
+        <circle cx="2506.7" cy="23" r="3" fill="#6DB33F"/>
+        <text x="2517.2" y="27.3" class="tick">SPRING BOOT</text>
+        <circle cx="2649.7" cy="23" r="3" fill="#7F52FF"/>
+        <text x="2660.2" y="27.3" class="tick">KOTLIN</text>
+        <circle cx="2747.9" cy="23" r="3" fill="#54C5F8"/>
+        <text x="2758.4" y="27.3" class="tick">FLUTTER</text>
+        <circle cx="2860.4" cy="23" r="3" fill="#BF5AF2"/>
+        <text x="2870.9" y="27.3" class="tick">GENERATIVE AI</text>
+        <circle cx="3019.0" cy="23" r="3" fill="#F5F5F7"/>
+        <text x="3029.5" y="27.3" class="tick">MCP</text>
+        <circle cx="3094.2" cy="23" r="3" fill="#E8E8ED"/>
+        <text x="3104.7" y="27.3" class="tick">SYMFONY</text>
+        <circle cx="3209.1" cy="23" r="3" fill="#E6522C"/>
+        <text x="3219.6" y="27.3" class="tick">PROMETHEUS</text>
+        <circle cx="3353.9" cy="23" r="3" fill="#F46800"/>
+        <text x="3364.4" y="27.3" class="tick">GRAFANA</text>
+        <circle cx="3466.4" cy="23" r="3" fill="#FCC624"/>
+        <text x="3476.9" y="27.3" class="tick">LINUX</text>
+        <circle cx="3554.7" cy="23" r="3" fill="#FFCA28"/>
+        <text x="3565.2" y="27.3" class="tick">FIREBASE</text>
+        <circle cx="3672.8" cy="23" r="3" fill="#3178C6"/>
+        <text x="3683.3" y="27.3" class="tick">TYPESCRIPT</text>
+      </g>
+    </g>
+  </g>
+</svg>

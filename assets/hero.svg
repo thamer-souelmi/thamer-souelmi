@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="title desc">
   <title id="title">Thamer Souelmi — Full-Stack &amp; DevOps Engineer</title>
-  <desc id="desc">Open to opportunities. Full-Stack and DevOps engineer working with Python, Angular, Terraform, Docker, GitLab CI/CD, generative AI and MCP.</desc>
+  <desc id="desc">Open to opportunities. Full-Stack and DevOps engineer working with Python, Angular, Terraform, Docker, GitLab CI/CD, generative AI and MCP. Based in Ariana, Tunis — remote-friendly, at Allence Tunisie.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0C0C13"/>
@@ -8,18 +8,18 @@
       <stop offset="1" stop-color="#050507"/>
     </linearGradient>
     <radialGradient id="gBlue">
-      <stop offset="0" stop-color="#0A84FF" stop-opacity="0.55"/>
+      <stop offset="0" stop-color="#0A84FF" stop-opacity="0.58"/>
       <stop offset="0.45" stop-color="#0A84FF" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#0A84FF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="gPurple">
-      <stop offset="0" stop-color="#BF5AF2" stop-opacity="0.44"/>
+      <stop offset="0" stop-color="#BF5AF2" stop-opacity="0.46"/>
       <stop offset="0.45" stop-color="#BF5AF2" stop-opacity="0.13"/>
       <stop offset="1" stop-color="#BF5AF2" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="gTeal">
-      <stop offset="0" stop-color="#64D2FF" stop-opacity="0.26"/>
-      <stop offset="0.5" stop-color="#64D2FF" stop-opacity="0.08"/>
+      <stop offset="0" stop-color="#64D2FF" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#64D2FF" stop-opacity="0.07"/>
       <stop offset="1" stop-color="#64D2FF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="gPink">
@@ -27,61 +27,93 @@
       <stop offset="0.5" stop-color="#FF375F" stop-opacity="0.08"/>
       <stop offset="1" stop-color="#FF375F" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="gAmber">
+      <stop offset="0" stop-color="#FF9F0A" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#FF9F0A" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FF9F0A" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#C4C4CE"/>
+      <stop offset="1" stop-color="#BDBDC8"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
       <stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.075"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.055"/>
     </pattern>
-    <clipPath id="cardClip"><rect x="0" y="0" width="880" height="290" rx="28"/></clipPath>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <clipPath id="cardClip"><rect x="0" y="0" width="880" height="300" rx="28"/></clipPath>
+    <clipPath id="nameClip"><text x="440" y="158" text-anchor="middle" class="name">Thamer Souelmi</text></clipPath>
   </defs>
   <style>
     .blob { will-change: transform; }
-    .b1 { transform-origin: 140px 26px; animation: d1 19s ease-in-out infinite alternate; }
-    .b2 { transform-origin: 742px 34px; animation: d2 23s ease-in-out infinite alternate; }
-    .b3 { transform-origin: 440px 296px; animation: d3 21s ease-in-out infinite alternate; }
-    .b4 { transform-origin: 700px 250px; animation: d4 17s ease-in-out infinite alternate; }
+    .b1 { transform-origin: 140px 24px; animation: d1 19s ease-in-out infinite alternate; }
+    .b2 { transform-origin: 746px 32px; animation: d2 23s ease-in-out infinite alternate; }
+    .b3 { transform-origin: 440px 306px; animation: d3 21s ease-in-out infinite alternate; }
+    .b4 { transform-origin: 716px 250px; animation: d4 17s ease-in-out infinite alternate; }
+    .b5 { transform-origin: 100px 280px; animation: d5 20s ease-in-out infinite alternate; }
     @keyframes d1 { from { transform: translate(0px, 0px) scale(1); } to { transform: translate(64px, 26px) scale(1.16); } }
     @keyframes d2 { from { transform: translate(0px, 0px) scale(1.04); } to { transform: translate(-56px, 38px) scale(0.94); } }
     @keyframes d3 { from { transform: translate(-30px, 0px) scale(1); } to { transform: translate(40px, -24px) scale(1.12); } }
     @keyframes d4 { from { transform: translate(0px, 0px) scale(1); } to { transform: translate(-44px, -20px) scale(1.1); } }
+    @keyframes d5 { from { transform: translate(0px, 0px) scale(1); } to { transform: translate(48px, -18px) scale(1.14); } }
     .name { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -1.8px; fill: url(#nameGrad); }
-    .role { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 21px; font-weight: 500; letter-spacing: 0.1px; fill: #D6D6DC; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 21px; font-weight: 500; letter-spacing: 0.1px; fill: #E8E8ED; }
     .caption { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; font-weight: 500; letter-spacing: 0.2px; fill: #6E6E73; }
-    .capsule-text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; letter-spacing: 1.5px; fill: #30D158; }
+    .capsule-text { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; fill: #30D158; }
   </style>
   <g clip-path="url(#cardClip)">
-    <rect width="880" height="290" fill="url(#bg)"/>
-    <circle class="blob b1" cx="140" cy="26" r="250" fill="url(#gBlue)"/>
-    <circle class="blob b2" cx="742" cy="34" r="240" fill="url(#gPurple)"/>
-    <circle class="blob b3" cx="440" cy="296" r="230" fill="url(#gTeal)"/>
-    <circle class="blob b4" cx="700" cy="250" r="190" fill="url(#gPink)"/>
-    <rect width="880" height="290" fill="url(#dots)"/>
+    <rect width="880" height="300" fill="url(#bg)"/>
+    <circle class="blob b1" cx="140" cy="24" r="255" fill="url(#gBlue)"/>
+    <circle class="blob b2" cx="746" cy="32" r="245" fill="url(#gPurple)"/>
+    <circle class="blob b3" cx="440" cy="306" r="235" fill="url(#gTeal)"/>
+    <circle class="blob b4" cx="716" cy="250" r="195" fill="url(#gPink)"/>
+    <circle class="blob b5" cx="100" cy="280" r="185" fill="url(#gAmber)"/>
+    <rect width="880" height="300" fill="url(#dots)"/>
+    <rect width="880" height="300" filter="url(#noise)" opacity="0.055"/>
+    <rect x="0" y="0" width="880" height="170" fill="url(#topSheen)"/>
   </g>
-  <rect x="0.75" y="0.75" width="878.5" height="288.5" rx="27.25" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="878.5" height="298.5" rx="27.25" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
-  <rect x="321" y="36" width="238" height="34" rx="17" fill="#30D158" fill-opacity="0.10" stroke="#30D158" stroke-opacity="0.34" stroke-width="1"/>
-  <circle cx="343" cy="53" r="4" fill="#30D158">
+  <rect x="321" y="34" width="238" height="34" rx="17" fill="#30D158" fill-opacity="0.10" stroke="#30D158" stroke-opacity="0.34" stroke-width="1"/>
+  <circle cx="343" cy="51" r="4" fill="#30D158">
     <animate attributeName="r" values="4;5;4" dur="2.4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;0.65;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="343" cy="53" r="4" fill="none" stroke="#30D158" stroke-width="1.2">
-    <animate attributeName="r" values="4;11" dur="2.4s" repeatCount="indefinite"/>
+  <circle cx="343" cy="51" r="4" fill="none" stroke="#30D158" stroke-width="1.2">
+    <animate attributeName="r" values="4;12" dur="2.4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.55;0" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="357" y="57" class="capsule-text">OPEN TO OPPORTUNITIES</text>
+  <text x="357" y="55" class="capsule-text">OPEN TO OPPORTUNITIES</text>
 
-  <text x="440" y="164" text-anchor="middle" class="name">Thamer Souelmi</text>
+  <text x="440" y="158" text-anchor="middle" class="name">Thamer Souelmi</text>
+  <g clip-path="url(#nameClip)">
+    <g transform="skewX(-20)">
+      <rect x="-480" y="96" width="150" height="96" fill="url(#sheen)">
+        <animate attributeName="x" values="-480;-480;1340;1340" keyTimes="0;0.52;0.88;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
 
-  <text x="440" y="208" text-anchor="middle" class="role" opacity="0">Full-Stack &amp; DevOps Engineer<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="-0.6s" repeatCount="indefinite" /><animate attributeName="y" values="212;208;208;204;204" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="-0.6s" repeatCount="indefinite" /></text>
-  <text x="440" y="208" text-anchor="middle" class="role" opacity="0">Python · Angular · Terraform · Docker<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="3.4s" repeatCount="indefinite" /><animate attributeName="y" values="212;208;208;204;204" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="3.4s" repeatCount="indefinite" /></text>
-  <text x="440" y="208" text-anchor="middle" class="role" opacity="0">Generative AI &amp; MCP<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="7.4s" repeatCount="indefinite" /><animate attributeName="y" values="212;208;208;204;204" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="7.4s" repeatCount="indefinite" /></text>
+  <rect x="214" y="180" width="453" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="440" y="208" text-anchor="middle" class="role" opacity="0">Full-Stack &amp; DevOps Engineer<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="y" values="212;208;208;204;204" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="-0.6s" repeatCount="indefinite"/></text>
+  <text x="440" y="208" text-anchor="middle" class="role" opacity="0">Python · Angular · Terraform · Docker<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="y" values="212;208;208;204;204" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="3.4s" repeatCount="indefinite"/></text>
+  <text x="440" y="208" text-anchor="middle" class="role" opacity="0">Generative AI &amp; MCP<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="7.4s" repeatCount="indefinite"/><animate attributeName="y" values="212;208;208;204;204" keyTimes="0;0.05;0.30;0.35;1" dur="12s" begin="7.4s" repeatCount="indefinite"/></text>
 
-  <text x="440" y="247" text-anchor="middle" class="caption">Allence Tunisie · Ariana, Tunis · Remote-friendly</text>
+  <text x="440" y="256" text-anchor="middle" class="caption">Allence Tunisie · Ariana, Tunis · Remote-friendly</text>
 </svg>
