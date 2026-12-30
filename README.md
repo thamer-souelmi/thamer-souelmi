@@ -38,24 +38,9 @@ I build end-to-end products — **Python &amp; Angular** features, **MCP-powered
 
 <h2 align="center"><img src="assets/icons/experience.svg" height="26" align="absmiddle" alt="" />&nbsp;Experience</h2>
 
-**Full-Stack, Generative AI & DevOps Engineer** · Allence Tunisie · *Jul. 2026 – Present*
-
-- **DevOps & infrastructure migration:** migrating the infrastructure and its Terraform state, adapting tooling and GitLab CI/CD pipelines to the migrated environments, and fixing version reports and archive dependency/metadata packaging.
-- **Career (AI-assisted recruitment platform):** CV analysis, job matching, AI-assisted interviews, candidate search and quizzes — full-stack contributions with a Python back-end and Angular front-end.
-- **Moveo (HR skills & internal mobility platform):** generative-AI features and integration of the Model Context Protocol (MCP).
-
-**End-of-Studies Intern — Cross-Platform Mobile** · ACTIA Engineering Services · *Feb. 2025 – Aug. 2025*
-
-- Developed a Kotlin Multiplatform + Jetpack Compose app for real-time monitoring of an electric bike.
-- Implemented Bluetooth Low Energy (BLE) communication for diagnostics and live data, backed by Firebase and REST APIs.
-
-**Software Development Intern** · ACTIA Engineering Services · *Jul. 2024 – Sept. 2024*
-
-- Built a Flutter app for testing and validating embedded e-bike systems; worked in Agile/Scrum sprints.
-
-**Immersion Intern** · Capgemini Tunis · *Jul. 2023 – Sept. 2023*
-
-- Designed a driver-drowsiness detection model using Python and OpenCV.
+<p align="center">
+  <img src="assets/experience.svg" width="100%" alt="Experience timeline. Allence Tunisie — Full-Stack, Generative AI &amp; DevOps Engineer (Jul. 2026 – Present): DevOps &amp; infrastructure migration (infrastructure and Terraform state, tooling and GitLab CI/CD pipelines adapted to migrated environments, version reports and archive dependency/metadata packaging); Career, AI-assisted recruitment platform (CV analysis, job matching, AI-assisted interviews, candidate search and quizzes — Python back-end, Angular front-end); Moveo, HR skills &amp; internal mobility platform (generative-AI features and Model Context Protocol integration). ACTIA Engineering Services — End-of-Studies Intern, Cross-Platform Mobile (Feb. 2025 – Aug. 2025): Kotlin Multiplatform + Jetpack Compose app for real-time monitoring of an electric bike; Bluetooth Low Energy communication for diagnostics and live data, backed by Firebase and REST APIs. ACTIA Engineering Services — Software Development Intern (Jul. 2024 – Sept. 2024): Flutter app for testing and validating embedded e-bike systems; Agile/Scrum sprints. Capgemini Tunis — Immersion Intern (Jul. 2023 – Sept. 2023): driver-drowsiness detection model using Python and OpenCV." />
+</p>
 
 <h2 align="center"><img src="assets/icons/projects.svg" height="26" align="absmiddle" alt="" />&nbsp;Projects</h2>
 
