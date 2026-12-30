@@ -44,13 +44,11 @@ I build end-to-end products — **Python &amp; Angular** features, **MCP-powered
 
 <h2 align="center"><img src="assets/icons/projects.svg" height="26" align="absmiddle" alt="" />&nbsp;Projects</h2>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Career** · *Allence Tunisie* | AI-assisted recruitment platform: CV analysis, job matching, AI-assisted interviews, candidate search and quizzes | Python · Angular · Generative AI |
-| **Moveo** · *Allence Tunisie* | HR skills & internal mobility platform with AI assistants (career paths, quizzes, career advice) and MCP integration | Python · Angular · Generative AI · MCP |
-| **[Esprit-Agri-Symfony](https://github.com/thamer-souelmi/Esprit-Agri-Symfony)** | Web & desktop management system for users, products and markets, with database and access control | Symfony · JavaFX |
-| **ERP Platform** *(academic)* | Identity & access management (IAM) modules and real-time messaging | Spring Boot · Angular · WebSocket |
-| **DevOps CI/CD Pipeline** *(academic)* | Automated tests, code-quality analysis, artifact publishing, containerization and monitoring of a Spring Boot application | JUnit · SonarQube · Nexus · Docker · Prometheus · Grafana |
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="Projects table. Career (Allence Tunisie): AI-assisted recruitment platform — CV analysis, job matching, AI-assisted interviews, candidate search and quizzes. Stack: Python, Angular, Generative AI. Moveo (Allence Tunisie): HR skills and internal mobility platform with AI assistants for career paths, quizzes and career advice, plus MCP integration. Stack: Python, Angular, Generative AI, MCP. Esprit-Agri-Symfony (public repository): web and desktop management system for users, products and markets, with database and access control. Stack: Symfony, JavaFX. ERP Platform (academic): identity and access management modules and real-time messaging. Stack: Spring Boot, Angular, WebSocket. DevOps CI/CD Pipeline (academic): automated tests, code-quality analysis, artifact publishing, containerization and monitoring of a Spring Boot application. Stack: JUnit, SonarQube, Nexus, Docker, Prometheus, Grafana." />
+</p>
+
+<p align="center"><sub>Public repo: <a href="https://github.com/thamer-souelmi/Esprit-Agri-Symfony">Esprit-Agri-Symfony</a></sub></p>
 
 <h2 align="center"><img src="assets/icons/stats.svg" height="26" align="absmiddle" alt="" />&nbsp;GitHub Stats</h2>
 

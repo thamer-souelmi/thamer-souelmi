@@ -24,6 +24,7 @@ from gen_hero import build_cta, build_hero, build_pill, build_ticker  # noqa: E4
 from gen_cards import STACK, build_bento, build_stack_card, stack_slug  # noqa: E402
 from gen_pipeline import build_pipeline  # noqa: E402
 from gen_experience import build_experience  # noqa: E402
+from gen_projects import build_projects  # noqa: E402
 
 SECTION_ICONS = {
     "about": ("user-circle-duotone", BLUE, INDIGO),
@@ -48,6 +49,7 @@ def main() -> None:
         write_asset(f"stack-{stack_slug(title)}.svg", build_stack_card(title, accent, items, idx))
     write_asset("pipeline.svg", build_pipeline())
     write_asset("experience.svg", build_experience())
+    write_asset("projects.svg", build_projects())
     write_asset("cta.svg", build_cta())
 
     ICONS.mkdir(parents=True, exist_ok=True)
